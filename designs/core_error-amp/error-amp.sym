@@ -1,0 +1,27 @@
+v {xschem version=3.4.7 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+L 4 110 -140 130 -140 {}
+L 4 110 -100 130 -100 {}
+L 4 230 -120 250 -120 {}
+L 4 130 -170 130 -70 {}
+L 4 130 -70 230 -120 {}
+L 4 130 -170 230 -120 {}
+L 7 170 -90 170 -70 {}
+L 7 170 -170 170 -150 {}
+B 5 167.5 -172.5 172.5 -167.5 {name=VDD sig_type=std_logic dir=inout}
+B 5 107.5 -142.5 112.5 -137.5 {name=VN sig_type=std_logic dir=in}
+B 5 107.5 -102.5 112.5 -97.5 {name=VP sig_type=std_logic dir=in}
+B 5 247.5 -122.5 252.5 -117.5 {name=OUT sig_type=std_logic dir=out}
+B 5 167.5 -72.5 172.5 -67.5 {name=VSS sig_type=std_logic dir=inout}
+T {VDD} 185 -144 0 1 0.2 0.2 {}
+T {VN} 135 -144 0 0 0.2 0.2 {}
+T {VP} 135 -104 0 0 0.2 0.2 {}
+T {OUT} 215 -124 0 1 0.2 0.2 {}
+T {VSS} 185 -104 0 1 0.2 0.2 {}
